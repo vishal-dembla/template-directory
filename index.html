@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HRTech - Directory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for a modern look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        body.bg-gray-900 {
+            background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 2rem 2rem;
+        }
+        .category-block, .tool-block {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white antialiased">
+    <div class="container mx-auto p-4">
+        <!-- HEADER -->
+        <header class="flex justify-between items-center py-4 border-b border-gray-700">
+            <h1 class="text-2xl font-bold tracking-tight">HRTech</h1>
+            <nav class="hidden md:flex items-center gap-6 text-sm">
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">Categories</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">About</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden p-2 rounded-md hover:bg-gray-800 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+            </button>
+        </header>
+        <nav id="mobile-menu" class="hidden md:hidden mt-4">
+            <a href="#" class="block text-gray-400 hover:text-white py-2">Categories</a>
+            <a href="#" class="block text-gray-400 hover:text-white py-2">Blog</a>
+            <a href="#" class="block text-gray-400 hover:text-white py-2">About</a>
+        </nav>
+
+        <!-- MAIN CATEGORIES PAGE -->
+        <main id="main-page">
+            <section class="text-center my-20 md:my-32">
+                <h2 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">Revolutionize Your HR Processes</h2>
+                <p class="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto mb-8">Select a category below to explore powerful tools designed to streamline your HR tasks.</p>
+            </section>
+            <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 my-12">
+                 <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Recruitment & ATS</h3><p class="text-gray-400">Tools for sourcing, tracking, and hiring top talent efficiently.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Onboarding & Offboarding</h3><p class="text-gray-400">Automate workflows for seamless employee transitions.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Performance Management</h3><p class="text-gray-400">Set goals, conduct reviews, and track employee performance.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">HRIS & Core HR</h3><p class="text-gray-400">Centralize employee data and manage core HR functions.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Compensation & Payroll</h3><p class="text-gray-400">Manage salaries, benefits, and payroll processing.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Employee Engagement</h3><p class="text-gray-400">Conduct surveys and run programs to boost morale.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Learning & Development</h3><p class="text-gray-400">Administer training and professional growth courses.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Workforce Analytics</h3><p class="text-gray-400">Gain insights from HR data to make informed decisions.</p></div>
+                <div class="category-block bg-gray-800 p-6 rounded-lg border border-gray-700 transform hover:-translate-y-2 transition-transform duration-300"><h3 class="text-xl font-bold mb-2">Benefits Administration</h3><p class="text-gray-400">Manage employee health plans, retirement, and other benefits.</p></div>
+            </section>
+        </main>
+
+        <!-- TOOLS LISTING PAGE -->
+        <section id="tools-page" class="hidden my-12">
+            <button id="back-to-main-button" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded-lg inline-flex items-center mb-8"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>Back to Categories</button>
+            <h2 id="tools-category-title" class="text-3xl md:text-4xl font-extrabold mb-8">Tools</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">ToolFolio</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">HireSphere</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">PerformUp</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">PayStream</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">EngagePulse</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">TalentTrack</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">KudoBoard</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">LearnWell</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">OnboardFlow</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">CoreHR Hub</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">BenefitEase</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">DataDrill HR</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">ExitRight</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">CompeteWise</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">ReviewCycle</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">ApplicantAI</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">RosterBot</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">ShiftPlan</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">CultureAmp</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">TimeTally</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">GoalGrid</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">SurveySparrow</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">PraisePod</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">SkillUp</div>
+                <div class="tool-block bg-gray-800 p-4 rounded-lg border border-gray-700 text-center transform hover:-translate-y-1 transition-transform">Headcount</div>
+            </div>
+        </section>
+
+        <!-- TOOL SUMMARY/DETAILS PAGE -->
+        <section id="summary-page" class="hidden my-12">
+            <button id="back-to-tools-button" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded-lg inline-flex items-center mb-12"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>Back to Tools</button>
+            
+            <div class="flex justify-between items-start mb-16">
+                <h2 id="tool-summary-title" class="text-4xl md:text-5xl font-bold text-blue-400" style="font-family: serif;">Tool Details</h2>
+                <div>
+                     <span class="inline-block border-2 border-blue-400 text-blue-400 rounded-full px-4 py-1 text-sm font-semibold">HR Software</span>
+                     <span class="inline-block border-2 border-blue-400 text-blue-400 rounded-full px-4 py-1 text-sm font-semibold ml-2">SaaS</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+                <div class="md:col-span-3">
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-widest mb-4">ABOUT</h3>
+                    <p id="summary-about" class="text-gray-300">A brief summary of the tool will appear here.</p>
+                </div>
+                <div class="md:col-span-6">
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-widest mb-4">TOOL DETAILS</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between border-b border-gray-700 pb-2">
+                            <span class="text-gray-400">Visit</span>
+                            <a id="summary-link" href="#" target="_blank" class="text-blue-400 hover:underline">Live Site ↗</a>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-700 pb-2">
+                            <span class="text-gray-400">Platform</span>
+                            <span id="summary-platform" class="text-white font-medium">SaaS</span>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-700 pb-2">
+                            <span class="text-gray-400">Year</span>
+                            <span id="summary-year" class="text-white font-medium">2025</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-3">
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-widest mb-4">CREDITS</h3>
+                     <div class="space-y-4">
+                        <div class="flex justify-between border-b border-gray-700 pb-2">
+                            <span class="text-gray-400">Design</span>
+                            <span class="text-white font-medium">HRTech</span>
+                        </div>
+                        <div class="flex justify-between border-b border-gray-700 pb-2">
+                            <span class="text-gray-400">Code</span>
+                            <span class="text-white font-medium">HRTech</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Screenshot Placeholder -->
+            <div class="mt-16 bg-gray-800 border-2 border-dashed border-gray-700 rounded-lg h-96 flex items-center justify-center">
+                <p class="text-gray-500">Tool Screenshot Placeholder</p>
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="text-center py-6 mt-20 border-t border-gray-700">
+            <p class="text-gray-500">&copy; 2025 HRTech. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Page Sections
+            const mainPage = document.getElementById('main-page');
+            const toolsPage = document.getElementById('tools-page');
+            const summaryPage = document.getElementById('summary-page');
+
+            // Interactive Elements
+            const categoryBlocks = document.querySelectorAll('.category-block');
+            const toolBlocks = document.querySelectorAll('.tool-block');
+            const backToMainButton = document.getElementById('back-to-main-button');
+            const backToToolsButton = document.getElementById('back-to-tools-button');
+            
+            // Dynamic Title Elements
+            const toolsCategoryTitle = document.getElementById('tools-category-title');
+            const toolSummaryTitle = document.getElementById('tool-summary-title');
+            
+            // Dynamic Summary Page Content
+            const summaryAbout = document.getElementById('summary-about');
+            const summaryPlatform = document.getElementById('summary-platform');
+
+            // Mobile Menu
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // --- Page Navigation Logic ---
+            const goToPage = (pageToShow) => {
+                [mainPage, toolsPage, summaryPage].forEach(page => page.classList.add('hidden'));
+                pageToShow.classList.remove('hidden');
+                window.scrollTo(0, 0);
+            };
+
+            categoryBlocks.forEach(block => {
+                block.addEventListener('click', () => {
+                    const title = block.querySelector('h3').textContent;
+                    toolsCategoryTitle.textContent = `Tools for ${title}`;
+                    goToPage(toolsPage);
+                });
+            });
+
+            toolBlocks.forEach(block => {
+                block.addEventListener('click', () => {
+                    const toolName = block.textContent;
+                    // --- Populate Summary Page ---
+                    toolSummaryTitle.innerHTML = `${toolName}'s Details`;
+                    summaryAbout.textContent = `An overview of ${toolName}, a best-in-class solution for modern HR departments seeking efficiency and data-driven insights.`;
+                    summaryPlatform.textContent = "Web Application";
+
+                    goToPage(summaryPage);
+                });
+            });
+
+            backToMainButton.addEventListener('click', () => goToPage(mainPage));
+            backToToolsButton.addEventListener('click', () => goToPage(toolsPage));
+
+            if (menuToggle && mobileMenu) {
+                menuToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+            }
+        });
+    </script>
+</body>
+</html>
